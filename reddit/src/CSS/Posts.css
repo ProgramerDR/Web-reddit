@@ -1,0 +1,279 @@
+.post-container {
+  width: 90%;
+  margin: 20px auto;
+  color: white;
+}
+
+/* Tarjeta principal */
+.post-card {
+  background: #0d2a54;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border-left: 8px solid #0098ff;
+}
+
+.avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+/* Usuario y texto */
+.post-content {
+  background: #ffffff;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.username {
+  color: #67c5ff;
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+
+.text {
+  color: #000;
+}
+
+/* Flechas */
+.votes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 22px;
+  margin-left: 10px;
+}
+
+.up {
+  color: red;
+  cursor: pointer;
+}
+
+.down {
+  color: cyan;
+  cursor: pointer;
+}
+
+/* Botones de acción */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.action-btn {
+  background: #006bff;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.action-btn:hover {
+  background: #0052cc;
+}
+
+/* Caja de comentario */
+.comment-box {
+  background: #0d2a54;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 8px solid #0098ff;
+}
+
+.comment-input {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #000;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.comment-input:focus {
+  outline: 2px solid #0098ff;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.submit-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background: #229954;
+}
+
+.cancel-btn {
+  background: #95a5a6;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #7f8c8d;
+}
+
+/* Sección de respuestas */
+.replies-section {
+  margin-top: 10px;
+}
+
+/* Respuesta */
+.reply-wrapper {
+  margin-left: 40px;
+  position: relative;
+}
+
+.reply-line {
+  width: 2px;
+  height: 80px;
+  background: white;
+  position: absolute;
+  left: -20px;
+  top: 15px;
+}
+
+.reply-card {
+  background: #0d2a54;
+  border-left: 8px solid #0098ff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Botón comentar (legacy) */
+.comment-btn {
+  margin-top: 10px;
+  background: #006bff;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .post-container {
+    width: 95%;
+  }
+
+  .avatar {
+    width: 45px;
+    height: 45px;
+  }
+
+  .reply-wrapper {
+    margin-left: 20px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+}
+
+/* Crear publicación */
+.crear-post-container {
+  width: 95%;
+  max-width: 600px;
+  margin: 20px auto;
+  background: white;
+  border: 1px solid #d0d0d0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.crear-post-input {
+  width: 100%;
+  height: 70px;
+  padding: 10px;
+  border: 1px solid #c0c0c0;
+  border-radius: 6px;
+  resize: none;
+}
+
+.crear-post-btn {
+  margin-top: 10px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Posts */
+.post-card {
+  width: 95%;
+  max-width: 600px;
+  margin: 15px auto;
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  padding: 12px 15px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.post-user {
+  font-weight: bold;
+  color: #0066ff;
+}
+
+.post-date {
+  font-size: 12px;
+  color: #7a7a7a;
+}
+
+.post-text {
+  font-size: 15px;
+  color: #333;
+}
+
+.no-posts {
+  text-align: center;
+  margin-top: 30px;
+}
