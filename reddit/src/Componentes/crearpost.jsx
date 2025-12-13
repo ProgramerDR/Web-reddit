@@ -6,26 +6,26 @@ const CrearPost = ({ onPostCreated }) => {
   const handleCrear = async () => {
     if (!texto.trim()) return alert("La publicación no puede estar vacía");
 
+    const user = JSON.parse(localStorage.getItem("usuario"));
+
+    if (!user) return alert("Debes iniciar sesión para publicar");
+
     try {
       const res = await fetch("http://localhost:3000/publicaciones", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          usuario: "UsuarioDemo", 
-          texto
+          usuario: user.Usuario,
+          correo: user.Correo,
+          texto: texto
         })
       });
 
-      if (!res.ok) {
-        const err = await res.text();
-        alert(err);
-        return;
-      }
+      if (!res.ok) return alert(await res.text());
 
       setTexto("");
-      onPostCreated(); 
+      onPostCreated();
     } catch (error) {
-      console.error(error);
       alert("Error al crear publicación");
     }
   };
